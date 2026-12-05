@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this archived release."
+title: "uLCI: code for an interpretable urinary metabolite index for lung cancer detection"
+version: 1.0.0
+doi: 10.5281/zenodo.XXXXXXX
+date-released: 2026-12-04
+license: CC0-1.0
+repository-code: "https://github.com/inbox4daxesh-code/urinary-metabolite-lung-cancer-index"
+keywords:
+  - lung cancer
+  - early detection
+  - urinary metabolites
+  - metabolomics
+  - LC-MS/MS
+  - prediction model
+  - external validation
+authors:
+  - family-names: Khan
+    given-names: Mohammed A.
+    affiliation: "Laboratory of Human Carcinogenesis, Center for Cancer Research, National Cancer Institute, NIH"
+  - family-names: Pine
+    given-names: Sharon R.
+    affiliation: "Division of Medical Oncology, University of Colorado Anschutz Medical Campus"
+  - family-names: Gonzalez
+    given-names: Frank J.
+    affiliation: "Cancer Innovation Laboratory, Center for Cancer Research, National Cancer Institute, NIH"
+  - family-names: Wang
+    given-names: Xin W.
+    affiliation: "Laboratory of Human Carcinogenesis, Center for Cancer Research, National Cancer Institute, NIH"
+  - family-names: Harris
+    given-names: Curtis C.
+    affiliation: "Laboratory of Human Carcinogenesis, Center for Cancer Research, National Cancer Institute, NIH"
+  - family-names: Patel
+    given-names: Daxesh P.
+    affiliation: "Laboratory of Human Carcinogenesis, Center for Cancer Research, National Cancer Institute, NIH"
+    email: daxeshkumar.patel@nih.gov
+preferred-citation:
+  type: article
+  title: "An Interpretable Urinary Metabolite Index (uLCI) for Noninvasive Lung Cancer Detection: Development and Independent External Validation"
+  journal: "Cancer Research Communications"
+  year: 2026
+  authors:
+    - family-names: Khan
+      given-names: Mohammed A.
+    - family-names: Pine
+      given-names: Sharon R.
+    - family-names: Gonzalez
+      given-names: Frank J.
+    - family-names: Wang
+      given-names: Xin W.
+    - family-names: Harris
+      given-names: Curtis C.
+    - family-names: Patel
+      given-names: Daxesh P.

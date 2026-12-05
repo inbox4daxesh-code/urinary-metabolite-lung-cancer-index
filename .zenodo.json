@@ -1,0 +1,45 @@
+{
+  "title": "uLCI: code for an interpretable urinary metabolite index for lung cancer detection",
+  "upload_type": "software",
+  "description": "R code for: Khan MA, Pine SR, Gonzalez FJ, Wang XW, Harris CC, Patel DP. An Interpretable Urinary Metabolite Index (uLCI) for Noninvasive Lung Cancer Detection: Development and Independent External Validation. Cancer Research Communications. A single script regenerates every number, figure, and data-derived table in the article from the two cohort data files.",
+  "creators": [
+    {
+      "name": "Khan, Mohammed A.",
+      "affiliation": "National Cancer Institute, NIH"
+    },
+    {
+      "name": "Pine, Sharon R.",
+      "affiliation": "University of Colorado Anschutz Medical Campus"
+    },
+    {
+      "name": "Gonzalez, Frank J.",
+      "affiliation": "National Cancer Institute, NIH"
+    },
+    {
+      "name": "Wang, Xin W.",
+      "affiliation": "National Cancer Institute, NIH"
+    },
+    {
+      "name": "Harris, Curtis C.",
+      "affiliation": "National Cancer Institute, NIH"
+    },
+    {
+      "name": "Patel, Daxesh P.",
+      "affiliation": "National Cancer Institute, NIH"
+    }
+  ],
+  "keywords": [
+    "lung cancer",
+    "early detection",
+    "urinary metabolites",
+    "metabolomics",
+    "LC-MS/MS",
+    "prediction model",
+    "external validation",
+    "R"
+  ],
+  "license": "cc-zero",
+  "access_right": "open",
+  "version": "1.0.0",
+  "notes": "Supported by the Intramural Research Program of the NIH, National Cancer Institute, Center for Cancer Research (ZIA BC 011492)."
+}
