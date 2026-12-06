@@ -1,6 +1,6 @@
 # uLCI: an interpretable urinary metabolite index for lung cancer detection
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24899338.svg)](https://doi.org/10.5281/zenodo.24899338)
 
 R code for:
 
@@ -126,13 +126,26 @@ Reporting follows TRIPOD+AI for the prediction model and REMARK for the prognost
 
 ## Data availability
 
-The participant-level data are not included in this repository. De-identified data are available from the corresponding author on reasonable request, subject to institutional approval and a data use agreement.
+The participant-level data are not included in this repository because they come from human research participants and are subject to institutional and consent restrictions.
+
+**What is available.** De-identified participant-level data for both cohorts, in exactly the format described under [Input files](#input-files): the four creatinine-normalized urinary metabolite concentrations (CR, NANA, CP, CS), age, sex, self-reported race, smoking status, case-control status, stage, histology, and survival follow-up. These are the files the script reads, so a recipient can reproduce every result in the article. Raw LC-MS/MS acquisition files can be requested in the same way.
+
+**How to request the data.** Send an email to the corresponding author, Daxesh P. Patel (daxeshkumar.patel@nih.gov), with:
+
+1. your name, position, and institution
+2. a short description of the research question and planned analyses
+3. the cohort or cohorts requested (NCI-MD, Colorado, or both)
+4. confirmation that you will not attempt to identify any participant and will not share the data with third parties
+
+**What happens next.** Requests are reviewed by the study investigators. Release requires approval by the relevant institutional review processes and a data use agreement between the institutions: NCI for the NCI-MD study, and the University of Colorado for the Colorado Lung Cancer Cohort. Data are released for noncommercial research consistent with participant consent.
+
+**Using the model without the data.** The locked model is fully specified above and in Supplementary Table S2 of the article. To score your own samples, log1p-transform the creatinine-normalized metabolite values, standardize each feature with the NCI-MD means and SDs saved by the script in `output/ulci_revision_results.json`, and apply the coefficients. Probabilities should be recalibrated in any new population.
 
 ## Citation
 
 Please cite the article and the archived release (see [`CITATION.cff`](CITATION.cff)):
 
-> Khan MA, Pine SR, Gonzalez FJ, Wang XW, Harris CC, Patel DP. uLCI: code for an interpretable urinary metabolite index for lung cancer detection. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Khan MA, Pine SR, Gonzalez FJ, Wang XW, Harris CC, Patel DP. uLCI: code for an interpretable urinary metabolite index for lung cancer detection. Zenodo. https://doi.org/10.5281/zenodo.24899338
 
 ## License
 

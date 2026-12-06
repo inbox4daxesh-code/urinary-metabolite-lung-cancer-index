@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the article and this archived release."
 title: "uLCI: code for an interpretable urinary metabolite index for lung cancer detection"
 version: 1.0.0
-doi: 10.5281/zenodo.XXXXXXX
-date-released: 2026-12-04
+doi: 10.5281/zenodo.24899338
+date-released: 2026-12-06
 license: CC0-1.0
 repository-code: "https://github.com/inbox4daxesh-code/urinary-metabolite-lung-cancer-index"
 keywords:
